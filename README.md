@@ -1,7 +1,7 @@
 <h1 align="left">hello! i'm Andrew!</h1>
 
 ## about me
-- passionate about cybersecurity, programming, + robotics
+- passionate about cybersecurity, machine learning, + robotics
 - startup enthusiast + entrepreneur
 - currently building in cyber
 - check out my website: https://www.andrewcwang.me/
