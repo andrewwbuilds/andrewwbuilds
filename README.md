@@ -3,7 +3,7 @@
 ## about me
 - passionate about cybersecurity, machine learning, + robotics
 - startup enthusiast + entrepreneur
-- currently building in cyber
+- currently building in embodied ai
 - check out my website: https://www.andrewcwang.me/
 
 ## my tech stack
